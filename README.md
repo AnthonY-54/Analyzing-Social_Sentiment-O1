@@ -18,19 +18,22 @@ Trained on the Sentiment140 dataset (1.6M tweets) and deployed through a Streaml
 5. Perform model interpretability and error analysis
 6. Deploy the model as an application
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
-Category	    Tools
-Language	    Python
-NLP	            NLTK, Scikit-learn
-Data Handling	    Pandas, NumPy
-Visualization	    Matplotlib, Seaborn
-Model	            Logistic Regression
-Feature Extraction  TF-IDF (Unigrams + Bigrams)
-Deployment	    Streamlit
+| Category | Tools |
+|----------|------|
+| Language | Python |
+| NLP | NLTK, Scikit-learn |
+| Data Handling | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn |
+| Model | Logistic Regression |
+| Feature Extraction | TF-IDF (Unigrams + Bigrams) |
+| Deployment | Streamlit |
 
-📂 Project Structure
 
+## 📂 Project Structure
+
+```text
 social-sentiment-analyzer/
 │
 ├── data/
@@ -49,6 +52,9 @@ social-sentiment-analyzer/
 │   └── app.py              # Streamlit app
 │
 └── README.md
+```
+
+
 
 🔄 Workflow
 
