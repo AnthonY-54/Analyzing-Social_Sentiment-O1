@@ -1,0 +1,44 @@
+# ------------------------------
+# Python cache & compiled files
+# ------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ------------------------------
+# Virtual environments
+# ------------------------------
+venv/
+env/
+nlp_env/
+.venv/
+
+# ------------------------------
+# Jupyter Notebook checkpoints
+# ------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------
+# Data files (VERY IMPORTANT)
+# ------------------------------
+data/raw/
+data/processed/
+
+# ------------------------------
+# Model files
+# ------------------------------
+models/
+*.pkl
+*.joblib
+
+# ------------------------------
+# OS files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# Streamlit cache
+# ------------------------------
+.streamlit/
